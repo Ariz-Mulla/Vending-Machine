@@ -102,4 +102,4 @@ These are set as constants/globals at the top of `Vending_Machine.c` and can be 
 - Input is read with `scanf`, so entering non-numeric text where a number is expected may cause unexpected behavior.
 
 ## Author
-Ariz Mulla — CSCI 291
+Ariz Mulla
